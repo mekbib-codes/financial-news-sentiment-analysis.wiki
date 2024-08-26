@@ -13,19 +13,19 @@
 - PyNance: A Python library for financial metrics, analysis, and data fetching.
     - [PyNance GitHub Repository](https://github.com/mqandil/pynance)
 
-- Stock Market and Financial Analysis
-    - Stock Market Basics: Learn about the basics of stock markets, how they work, and the importance of stock analysis.
-        - [Investopedia: Stock Market](https://www.investopedia.com/terms/s/stockmarket.asp)
-        - [Investopedia: Stock Analysis](https://www.investopedia.com/terms/s/stock-analysis.asp)
+## Stock Market and Financial Analysis
+- Stock Market Basics: Learn about the basics of stock markets, how they work, and the importance of stock analysis.
+    - [Investopedia: Stock Market](https://www.investopedia.com/terms/s/stockmarket.asp)
+    - [Investopedia: Stock Analysis](https://www.investopedia.com/terms/s/stock-analysis.asp)
 
-- Version Control and CI/CD
-    - Git Basics: Understanding version control with Git.
-        - [Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/what-is-version-control)
-    - CI/CD Introduction: An introduction to Continuous Integration and Continuous Deployment (CI/CD).
-        - [Atlassian CI/CD Guide](https://www.atlassian.com/continuous-delivery/continuous-integration)
+## Version Control and CI/CD
+- Git Basics: Understanding version control with Git.
+    - [Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/what-is-version-control)
+- CI/CD Introduction: An introduction to Continuous Integration and Continuous Deployment (CI/CD).
+    - [Atlassian CI/CD Guide](https://www.atlassian.com/continuous-delivery/continuous-integration)
 
-- Data Engineering
-    - Data Engineering Role: Understanding the role of a Data Engineer, including required skills and background.
+## Data Engineering
+- Data Engineering Role: Understanding the role of a Data Engineer, including required skills and background.
     - [AltexSoft: What is a Data Engineer](https://www.altexsoft.com/blog/what-is-data-engineer-role-skills/)
 
 Feel free to explore these resources as you work on the project. They will provide valuable insights and help you understand the tools and techniques used in financial news sentiment and stock price analysis.
