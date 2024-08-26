@@ -12,10 +12,10 @@
     - Correlation Analysis: To examine the relationship between news sentiment and stock price fluctuations.
 
 ## Key Sections
-[Project Structure](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): Detailed description of the project organization, including key directories and files.
-[Task Breakdown](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): Overview of the tasks involved, including EDA, sentiment analysis, stock price analysis, and correlation analysis.
-[How to Contribute](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): Guidelines for contributing to the project, including opening issues and submitting pull requests.
-[Resources and References](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): A list of useful resources and references for further reading.
+- [Project Structure](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): Detailed description of the project organization, including key directories and files.
+- [Task Breakdown](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): Overview of the tasks involved, including EDA, sentiment analysis, stock price analysis, and correlation analysis.
+- [How to Contribute](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): Guidelines for contributing to the project, including opening issues and submitting pull requests.
+- [Resources and References](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): A list of useful resources and references for further reading.
 
 ## Getting Started
 - Clone the Repository: Start by cloning the project repository to your local machine.
@@ -26,4 +26,4 @@
 This project is part of the 10 Academy AI Mastery program, designed to enhance skills in Data Engineering, Financial Analytics, and Machine Learning. The challenge simulates real-world scenarios in financial analytics, requiring quick adaptation, innovative thinking, and collaboration.
 
 ## Contact
-For any questions or contributions, feel free to reach out via the project's [GitHub Issues](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#) page.
+For any questions or contributions, feel free to reach out via the project's [GitHub Issues](https://github.com/Ty-Miki/financial-news-sentiment-analysis/issues) page.
