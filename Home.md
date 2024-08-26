@@ -14,7 +14,7 @@
 ## Key Sections
 - [Project Structure](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/Project-Structure): Detailed description of the project organization, including key directories and files.
 - [Task Breakdown](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): Overview of the tasks involved, including EDA, sentiment analysis, stock price analysis, and correlation analysis.
-- [How to Contribute](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): Guidelines for contributing to the project, including opening issues and submitting pull requests.
+- [How to Contribute](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/contribute): Guidelines for contributing to the project, including opening issues and submitting pull requests.
 - [Resources and References](https://github.com/Ty-Miki/financial-news-sentiment-analysis/wiki/_new#): A list of useful resources and references for further reading.
 
 ## Getting Started
