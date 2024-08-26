@@ -26,5 +26,6 @@
 
 - Data Engineering
     - Data Engineering Role: Understanding the role of a Data Engineer, including required skills and background.
-    - [AltexSoft]: What is a Data Engineer(https://www.altexsoft.com/blog/what-is-data-engineer-role-skills/)
+    - [AltexSoft: What is a Data Engineer](https://www.altexsoft.com/blog/what-is-data-engineer-role-skills/)
+
 Feel free to explore these resources as you work on the project. They will provide valuable insights and help you understand the tools and techniques used in financial news sentiment and stock price analysis.
